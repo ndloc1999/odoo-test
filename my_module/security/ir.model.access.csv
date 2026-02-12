@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+
+access_people_user,people.user,model_people,model_people_user,1,0,0,0
+access_people_manager,people.manager,model_people,model_people_manager,1,1,1,1

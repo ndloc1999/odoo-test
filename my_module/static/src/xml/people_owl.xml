@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="my_module.PeopleList">
+        <div class="container mt-3">
+            <h2>People List</h2>
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Date of Birth</th>
+                        <th>Phone</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <t t-foreach="state.people" t-as="person" t-key="person.id">
+                        <tr>
+                            <td><t t-esc="person.name"/></td>
+                            <td><t t-esc="person.age"/></td>
+                            <td><t t-esc="person.gender"/></td>
+                            <td><t t-esc="person.day_of_birth"/></td>
+                            <td><t t-esc="person.phone_number"/></td>
+                            <td><t t-esc="person.email"/></td>
+                        </tr>
+                    </t>
+                </tbody>
+            </table>
+
+        </div>
+    </t>
+
+</templates>
